@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Level 2 - Tailwind CSS</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- ============================= -->
+    <!-- HEADER -->
+    <!-- ============================= -->
+
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5">
+
+            <h1 class="text-2xl font-bold text-blue-600">
+                TechSolutions
+            </h1>
+
+        </div>
+    </header>
+
+
+    <!-- ============================= -->
+    <!-- TASK 1: RESPONSIVE CARD -->
+    <!-- ============================= -->
+
+    <section class="max-w-7xl mx-auto px-6 py-12">
+
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold">
+                Featured Service
+            </h2>
+
+            <p class="text-gray-600 mt-2">
+                A responsive card using Tailwind CSS.
+            </p>
+        </div>
+
+
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                    max-w-md mx-auto">
+
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80"
+                alt="Modern Office" class="w-full h-56 object-cover">
+
+            <div class="p-6">
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Modern Web Development
+                </h3>
+
+                <p class="text-gray-600 mb-5">
+                    We build modern, responsive and user-friendly
+                    websites using the latest technologies.
+                </p>
+
+                <button class="bg-blue-600 text-white px-5 py-2.5
+                           rounded-lg hover:bg-blue-700
+                           transition">
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- TASK 2: RESPONSIVE GRID -->
+    <!-- ============================= -->
+
+    <section class="bg-white py-12">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-10">
+
+                <h2 class="text-3xl font-bold">
+                    Our Projects
+                </h2>
+
+                <p class="text-gray-600 mt-2">
+                    Responsive grid layout using Tailwind CSS.
+                </p>
+
+            </div>
+
+
+            <!-- Responsive Grid -->
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Project 1 -->
+                <div class="bg-gray-100 p-6 rounded-xl">
+
+                    <h3 class="text-xl font-bold mb-2">
+                        E-Commerce Website
+                    </h3>
+
+                    <p class="text-gray-600">
+                        A modern online shopping platform.
+                    </p>
+
+                </div>
+
+
+                <!-- Project 2 -->
+                <div class="bg-gray-100 p-6 rounded-xl">
+
+                    <h3 class="text-xl font-bold mb-2">
+                        Weather Application
+                    </h3>
+
+                    <p class="text-gray-600">
+                        Real-time weather information application.
+                    </p>
+
+                </div>
+
+
+                <!-- Project 3 -->
+                <div class="bg-gray-100 p-6 rounded-xl">
+
+                    <h3 class="text-xl font-bold mb-2">
+                        Finance Dashboard
+                    </h3>
+
+                    <p class="text-gray-600">
+                        Dashboard for tracking personal finances.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- TASK 3: SERVICES SECTION -->
+    <!-- ============================= -->
+
+    <section class="py-16 bg-gray-100">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Section Heading -->
+
+            <div class="text-center mb-12">
+
+                <span class="text-blue-600 font-semibold">
+                    WHAT WE OFFER
+                </span>
+
+                <h2 class="text-4xl font-bold mt-2">
+                    Our Services
+                </h2>
+
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">
+                    We provide modern digital solutions to help
+                    businesses grow and build a strong online presence.
+                </p>
+
+            </div>
+
+
+            <!-- Services Grid -->
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+                <!-- Service 1 -->
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm
+                            hover:shadow-xl transition">
+
+                    <div class="w-14 h-14 bg-blue-100
+                                text-blue-600 rounded-xl
+                                flex items-center justify-center
+                                text-2xl mb-6">
+                        💻
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Web Development
+                    </h3>
+
+                    <p class="text-gray-600">
+                        We create fast, responsive and modern
+                        websites for businesses and individuals.
+                    </p>
+
+                </div>
+
+
+                <!-- Service 2 -->
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm
+                            hover:shadow-xl transition">
+
+                    <div class="w-14 h-14 bg-green-100
+                                text-green-600 rounded-xl
+                                flex items-center justify-center
+                                text-2xl mb-6">
+                        📱
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Responsive Design
+                    </h3>
+
+                    <p class="text-gray-600">
+                        Our websites work smoothly on mobile,
+                        tablet and desktop devices.
+                    </p>
+
+                </div>
+
+
+                <!-- Service 3 -->
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm
+                            hover:shadow-xl transition">
+
+                    <div class="w-14 h-14 bg-purple-100
+                                text-purple-600 rounded-xl
+                                flex items-center justify-center
+                                text-2xl mb-6">
+                        🎨
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        UI/UX Design
+                    </h3>
+
+                    <p class="text-gray-600">
+                        We design clean, attractive and
+                        user-friendly interfaces.
+                    </p>
+
+                </div>
+
+
+                <!-- Service 4 -->
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm
+                            hover:shadow-xl transition">
+
+                    <div class="w-14 h-14 bg-yellow-100
+                                text-yellow-600 rounded-xl
+                                flex items-center justify-center
+                                text-2xl mb-6">
+                        ⚡
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Performance Optimization
+                    </h3>
+
+                    <p class="text-gray-600">
+                        We optimize websites for better speed,
+                        performance and user experience.
+                    </p>
+
+                </div>
+
+
+                <!-- Service 5 -->
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm
+                            hover:shadow-xl transition">
+
+                    <div class="w-14 h-14 bg-red-100
+                                text-red-600 rounded-xl
+                                flex items-center justify-center
+                                text-2xl mb-6">
+                        🔒
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Web Security
+                    </h3>
+
+                    <p class="text-gray-600">
+                        We implement secure development practices
+                        to protect applications and users.
+                    </p>
+
+                </div>
+
+
+                <!-- Service 6 -->
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm
+                            hover:shadow-xl transition">
+
+                    <div class="w-14 h-14 bg-indigo-100
+                                text-indigo-600 rounded-xl
+                                flex items-center justify-center
+                                text-2xl mb-6">
+                        🚀
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Digital Solutions
+                    </h3>
+
+                    <p class="text-gray-600">
+                        Complete digital solutions designed
+                        around your business requirements.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- FOOTER -->
+    <!-- ============================= -->
+
+    <footer class="bg-gray-900 text-white text-center py-6">
+
+        <p>
+            © 2026 TechSolutions. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
